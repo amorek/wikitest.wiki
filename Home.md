@@ -1,3 +1,3 @@
 Welcome to the wikitest wiki!
 Trigger Handler
-[link](/TriggerHandler "title")
+[link](/https://github.com/amorek/wikitest/wiki/Trigger-Handler "title")
